@@ -1,6 +1,6 @@
-# Lean 4 Formalization: Countable Unions of Positional Π⁰₃ Objectives
+# Lean 4 Formalization: Countable Unions of Positional Π⁰₃ Objectives and a Σ⁰₄-Complete Example
 
-Standalone Lean 4 formalization accompanying *Countable Unions of Positional Π⁰₃ Objectives*.
+Standalone Lean 4 formalization accompanying *Countable Unions of Positional Π⁰₃ Objectives and a Σ⁰₄-Complete Example*.
 
 ## Requirements
 

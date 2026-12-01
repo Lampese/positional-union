@@ -7,7 +7,7 @@ public import PositionalUnions.Pi03Fusion
 public import PositionalUnions.BlockReturn
 
 /-!
-# Countable Unions of Positional Π⁰₃ Objectives — Top-Level Entrypoint
+# Countable Unions of Positional Π⁰₃ Objectives and a Σ⁰₄-Complete Example
 
 Exports the main formalized results corresponding to the paper:
 
