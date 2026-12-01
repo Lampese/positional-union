@@ -19,18 +19,18 @@ Exports the main formalized results corresponding to the paper:
   - `corollary_A_5_finite_disjunction`: uniform positionality of finite disjunctions `WExistsFin`.
   - `corollary_A_6_cardinal_universal`: cardinal-universal ordered target for graphs of size `< κ`.
 
-* **Section 3** (path and cut lemmas for `Π⁰₃` fusion):
+* **Section 3** (selected steps for `Π⁰₃` fusion):
   - `lemma_3_3_splice`: splicing backward-closed cut witnesses (`Pi03Fusion.splice`).
-  - `lemma_3_4_descending_rows`: stability of lists with decreasing cuts
+  - `lemma_3_4_descending_rows`: depth-switching step yielding infinitely many strict steps
     (`Pi03Fusion.descendingRows`).
-  - `lemma_3_5_nested_cuts`: strictly nested cuts with predecessor steps
+  - `lemma_3_5_nested_cuts`: strictly nested cuts with predecessor steps from bounded traces
     (`Pi03Fusion.nestedCuts`).
 
-* **Section 4** (transfer lemmas from block targets to single moves):
+* **Section 4** (selected transfer steps from block targets to single moves):
   - `lemma_4_3_separated_restarts`: soundness of separated restarts
     (`BlockReturn.separated_restart_sound`).
-  - `lemma_4_4_two_choices`: parity projection to two moves per vertex
-    (`BlockReturn.project_two_choices`).
+  - `lemma_4_4_two_choices`: parity projection from a two-copy positional strategy to two
+    candidate moves per vertex (`BlockReturn.project_two_choices`).
   - `lemma_4_6_losing_loops`: eliminating losing self-loops via the one-player chain test
     (`BlockReturn.fix_losing_loops`).
   - `chain_test_of_components`: chain test for unions of positional prefix-independent
